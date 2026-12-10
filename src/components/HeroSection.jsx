@@ -92,7 +92,7 @@ export default function HeroSection() {
               Advancing Governance and Development in Africa
             </h1>
             <p className="lead mb-5" itemProp="description">
-              An independent, non-profit, non-governmental, and research-centred think tank, focused on advancing good
+              An independent, non-profit, non-governmental, and research-centred organisation, focused on advancing good
               governance, accountability, and development in Nigeria and Africa.
             </p>
             <div className="d-inline-flex gap-3 flex-wrap justify-content-center" role="group" aria-label="Call to action buttons">

@@ -26,6 +26,7 @@ const management = [
   { name: 'Ayodeji Ayinde', role: 'Head, Legal & Compliance', bio: '', photo: '/Ayodeji Ayinde.jpeg' },
   { name: 'Young Mfon', role: 'Program Lead, International Affairs (IAP)', bio: '', photo: '/Young Mfon.jpeg' },
   { name: 'Oyinmiebi Peter', role: 'Program Lead, Elections Credibility Monitoring (ECMP)', bio: '', photo: '/Oyinmiebi Peter.jpeg' },
+  { name: 'Stella Anaele', role: 'Stakeholder & Community Engagement Lead', bio: '', photo: '/Stella Anaele.jpeg' },
 ]
 
 const slugify = (name) =>
